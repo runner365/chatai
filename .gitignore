@@ -1,0 +1,65 @@
+# === Vue 3 项目通用 .gitignore ===
+
+# 1. 依赖目录
+node_modules/
+.pnp
+.pnp.js
+
+# 2. 构建产物 / 打包输出
+dist/
+dist-ssr/
+build/
+.output/
+.vite-ssg-dist/
+.nuxt/
+.server/
+.temp/
+
+# 3. 本地环境变量 & 敏感配置
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.crt
+
+# 4. 日志 & 调试
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.vscode-test/
+coverage/
+.nyc_output/
+
+# 5. 编辑器 / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 6. TypeScript / Volar 缓存
+*.tsbuildinfo
+.volar/
+.vue-tsc/
+
+# 7. Cypress / Playwright / e2e 相关
+/cypress/videos/
+/cypress/screenshots/
+/playwright-report/
+/test-results/
+
+# 8. 其他临时文件
+*.tmp
+*.bak
+.cache/
+.parcel-cache/
+.release/
+
+

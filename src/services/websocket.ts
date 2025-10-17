@@ -35,10 +35,11 @@ export class WebSocketService {
       this.userId = userId;
       this.status.value = WebSocketStatus.CONNECTING;
       
-      this.socket = new WebSocket(`${this.baseUrl}/chat?userId=${userId}`);
+      let url = `${this.baseUrl}/chat?userId=${userId}`
+      this.socket = new WebSocket(url);
       
       this.socket.onopen = () => {
-        console.log('WebSocket connection established');
+        console.log('WebSocket connection established, url:', url);
         this.status.value = WebSocketStatus.OPEN;
         resolve(true);
       };
